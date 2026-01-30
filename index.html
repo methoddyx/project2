@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Delete Discord Webhook</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Delete Discord Webhook</h1>
+        
+        <div class="input-group">
+            <input 
+                type="text" 
+                id="webhookUrl" 
+                placeholder="Paste webhook URL here..."
+                autocomplete="off"
+                spellcheck="false">
+        </div>
+        
+        <button id="deleteBtn" disabled>
+            Delete Webhook
+        </button>
+        
+        <div id="result">
+            Paste a webhook URL to delete it
+        </div>
+        
+        <div class="loading" id="loading">
+            <div class="spinner"></div>
+            Deleting webhook...
+        </div>
+        
+        <div class="note">
+            Only delete webhooks that you own or have permission to delete.
+            This action cannot be undone.
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,135 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    background: #36393f;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+}
+
+.container {
+    background: #2f3136;
+    border-radius: 8px;
+    padding: 30px;
+    width: 100%;
+    max-width: 500px;
+    box-shadow: 0 8px 32px rgba(0, 0, 0, 0.3);
+    border: 1px solid #40444b;
+}
+
+h1 {
+    color: #fff;
+    text-align: center;
+    margin-bottom: 25px;
+    font-size: 24px;
+    font-weight: 600;
+}
+
+.input-group {
+    margin-bottom: 20px;
+}
+
+input[type="text"] {
+    width: 100%;
+    padding: 14px;
+    background: #202225;
+    border: 2px solid #40444b;
+    border-radius: 4px;
+    color: #fff;
+    font-size: 14px;
+    outline: none;
+    transition: border-color 0.2s;
+}
+
+input[type="text"]:focus {
+    border-color: #5865f2;
+}
+
+input[type="text"]::placeholder {
+    color: #72767d;
+}
+
+button {
+    width: 100%;
+    padding: 14px;
+    background: #ed4245;
+    color: white;
+    border: none;
+    border-radius: 4px;
+    font-size: 16px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background 0.2s;
+    margin-bottom: 15px;
+}
+
+button:hover {
+    background: #d83639;
+}
+
+button:disabled {
+    background: #4f545c;
+    cursor: not-allowed;
+}
+
+#result {
+    background: #202225;
+    border-radius: 4px;
+    padding: 12px;
+    color: #fff;
+    font-size: 14px;
+    text-align: center;
+    min-height: 45px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    word-break: break-all;
+    border-left: 4px solid #5865f2;
+}
+
+.success {
+    border-left-color: #3ba55c !important;
+}
+
+.error {
+    border-left-color: #ed4245 !important;
+}
+
+.loading {
+    display: none;
+    text-align: center;
+    color: #72767d;
+    font-size: 14px;
+    margin-top: 10px;
+}
+
+.spinner {
+    width: 20px;
+    height: 20px;
+    border: 2px solid #40444b;
+    border-top-color: #5865f2;
+    border-radius: 50%;
+    animation: spin 1s linear infinite;
+    display: inline-block;
+    margin-right: 10px;
+    vertical-align: middle;
+}
+
+@keyframes spin {
+    to { transform: rotate(360deg); }
+}
+
+.note {
+    color: #72767d;
+    font-size: 12px;
+    text-align: center;
+    margin-top: 20px;
+    line-height: 1.4;
+}
